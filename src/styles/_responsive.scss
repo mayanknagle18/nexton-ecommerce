@@ -1,0 +1,208 @@
+@use "variables" as *;
+@media (max-width: 1400px){
+    // home style
+    .ne_home_ship_detail_wrap {
+        padding: 18px 28px;
+        border-radius: 12px;
+    }
+    .ne_home_ship_detail_card {
+        gap: 10px; 
+    }
+    .ne_home_ship_detail_card .ne_home_ship_detail_img {
+        width: 20px;
+    }
+    .ne_home_ship_detail_card .ne_home_ship_detail_cont h4 {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .ne_home_explore_card {
+        padding: 30px;
+        border-radius: 12px;
+        gap: 10px;
+    }
+    .ne_new_collection_wrap {
+        padding: 70px 80px;
+        border-radius: 20px;
+    }
+}
+@media (max-width: 1199px){
+    // home style
+    .ne_main {
+        padding-top: 93px;
+    }
+    .ne_banner .carousel-caption h1 {
+        margin-bottom: 20px;
+        max-width: 615px;
+    }
+    .ne_banner .carousel-caption h3 {
+        font-size: 18px;
+        line-height: 26px;
+        margin-bottom: 20px;
+    }
+    .ne_banner .carousel-indicators {
+        padding: 20px 40px;
+    }
+    .ne_home_ship_detail_wrap {
+        padding: 12px 16px;
+    }
+    .ne_home_ship_detail_card {
+        gap: 8px; 
+    }
+    .ne_home_ship_detail_card .ne_home_ship_detail_cont h4 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .ne_home_ship_detail_card .ne_home_ship_detail_img {
+        width: 18px;
+    }
+    .ne_home_ship_detail_card .ne_home_ship_detail_cont h6 {
+        font-size: 13px;
+        line-height: 18px;
+    }
+    .ne_home_ship_detail {
+        padding: 52px 0;
+    }
+    .ne_section h2 {
+        margin-bottom: 30px;
+    }
+    .ne_section {
+        padding: 65px 0;
+    }
+    .ne_recommend_card_block .ne_recommend_card_cont .ne_recommend_card_left h6 {
+        margin-bottom: 10px;
+    }
+    .ne_new_collection_wrap {
+        padding: 50px 60px;
+        border-radius: 16px;
+        background-size: 65%;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h4 {
+        font-size: 18px;
+        line-height: 24px;
+        margin-bottom: 10px;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h2 {
+        margin-bottom: 20px;
+        max-width: 340px;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h5 {
+        font-size: 18px;
+        line-height: 24px;
+        margin-bottom: 20px;
+    }
+    .ne_home_new_collection {
+        padding: 40px 0;
+    }
+}
+@media (max-width: 991px){
+    // home style
+    .ne_banner .carousel-caption h1 {
+        margin-bottom: 15px;
+        max-width: 460px;
+    }
+    .ne_banner .carousel-caption h3 {
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 15px;
+    }
+    .ne_banner .carousel-caption .ne_button {
+        gap: 8px;
+    }
+    .ne_banner .carousel-caption .ne_button img {
+        width: 16px;
+        height: 16px;
+    }
+    .ne_banner .carousel-indicators {
+        padding: 30px;
+    }
+    .ne_home_ship_detail_wrap {
+        width: 100%;
+        overflow-x: auto; 
+        white-space: nowrap;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+    } 
+    .ne_home_ship_detail_card { 
+        padding: 0 20px;
+    }
+    .ne_swiper_slide .swiper-wrapper {
+        margin-bottom: 50px;
+    }
+    .ne_new_collection_wrap {
+        padding: 35px 50px;
+        border-radius: 12px;
+        background-size: 68%;
+    }
+    .ne_home_new_collection {
+        padding: 30px 0;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h2 {
+        margin-bottom: 15px;
+    }
+}
+@media (max-width: 767px){
+    // home style
+    .ne_main {
+        padding-top: 69px;
+    }
+    .ne_banner_img {
+        height: 550px;
+        background-color: $gray-color;
+        border-bottom: 1px solid $border-color;
+    }
+    .ne_banner_img img {
+        display: none;
+    }
+    .ne_banner .carousel-caption h3 {
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 8px;
+    }
+    .ne_banner .carousel-caption h1 {
+        margin-bottom: 40px;
+        max-width: 100%;
+    }
+    .ne_banner .carousel-indicators {
+        padding: 32px 20px;
+        justify-content: flex-start;
+    }
+    .ne_home_explore_card {
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .ne_section h2 {
+        margin-bottom: 24px;
+    }
+    .ne_section {
+        padding: 50px 0;
+    }
+    .ne_home_explore_card h3 {
+        margin-bottom: 0;
+    }
+    .ne_recommend_card_block .ne_recommend_card_cont .ne_recommend_card_left h5 {
+        margin-bottom: 0;
+    }
+    .ne_recommend_card_block .ne_recommend_card_cont .ne_recommend_card_right h5 {
+        margin-bottom: 0;
+    }
+    .ne_new_collection_wrap {
+        padding: 30px 25px;
+        border-radius: 10px;
+        background-image: none;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h2 {
+        max-width: 100%;
+        margin-bottom: 10px;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h4 {
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 5px;
+    }
+    .ne_new_collection_wrap .ne_new_collection_cont h5 {
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 15px;
+    }
+}

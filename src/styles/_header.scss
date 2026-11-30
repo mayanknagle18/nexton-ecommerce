@@ -1,0 +1,164 @@
+@use "variables" as *;
+.ne_header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.ne_navbar {
+    padding: 24px 0; 
+    border-bottom: 1px solid $border-color;
+    background-color: $white-color;
+}
+.ne_navbar_brand {
+    padding: 0;
+    margin: 0;
+    width: 119px;
+    height: auto;
+    overflow: hidden;
+    .ne_mobile_logo {
+        display: none;
+    }
+}
+.ne_header_nav {
+    margin: 0 auto;
+}
+.ne_navbar_collapse {
+    flex-grow: 0;
+}
+.ne_header_search {
+    position: relative;
+    .ne_search_img {
+        width: 20px;
+        height: 20px;
+        overflow: hidden;
+        display: flex;
+        position: absolute;
+        top: 50%;
+        left: 24px;
+        transform: translateY(-50%);
+    }
+    .ne_search_input {
+        padding: 16px 24px 16px 54px;
+        border-radius: 100px;
+        background-color: $gray-color;
+        border: 1px solid transparent;
+        height: 52px;
+        min-width: 400px; 
+        width: auto;
+        &::placeholder {
+            color: $text-color-2;
+        }
+    }
+}
+.ne_header_right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    .ne_user_btn, .ne_cart_btn {
+        width: 24px;
+        height: 24px;
+        overflow: hidden;
+        display: flex;
+        border: 0;
+        background-color: transparent;
+    }
+    .ne_header_cart {
+        position: relative;
+        .ne_cart_count {
+            width: 20px;
+            height: 20px;
+            border-radius: 100px;
+            background-color: $secondary-color;
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            span {
+                font-family: 'poppins-medium', sans-serif;
+                font-size: 12px;
+                line-height: 20px;
+                color: $white-color;
+                text-align: center;
+            }
+        }
+    }
+}
+.ne_header_toggle {
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+    display: flex;
+    &:focus {
+        box-shadow: none;
+    }
+    .navbar-toggler-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
+@media (max-width: 1199px) {
+    .ne_navbar {
+        padding: 20px 0;
+    }
+    .ne_navbar_brand {
+        width: 100px;
+    }
+}
+@media (max-width: 991px) {
+    .ne_header_right {
+        justify-content: end;
+    }
+}
+@media (max-width: 767px) {
+    .ne_navbar {
+        padding: 16px 0;
+    }
+    .ne_navbar_brand .ne_desktop_logo {
+        display: none;
+    }
+    .ne_navbar_brand {
+        width: 24px;
+    }
+    .ne_navbar_brand .ne_mobile_logo {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        overflow: hidden;
+    }
+    .ne_header_search .ne_search_input {
+        padding: 10px 16px 10px 36px;
+        height: 36px;
+        min-width: 200px;
+        max-width: 200px;
+    }
+    .ne_header_search .ne_search_img {
+        width: 14px;
+        height: 14px;
+        left: 16px;
+    }
+    .ne_header_right .ne_user_btn, .ne_header_right .ne_cart_btn {
+        width: 18px;
+        height: 18px;
+    }
+    .ne_header_right {
+        gap: 12px; 
+    }
+    .ne_header_right .ne_header_cart .ne_cart_count {
+        width: 16px;
+        height: 16px;
+        top: -6px;
+        right: -6px;
+        span {
+            font-size: 9px;
+            line-height: 16px;
+        }
+    }
+}

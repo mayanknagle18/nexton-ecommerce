@@ -1,0 +1,251 @@
+@use "variables" as *;
+// home style
+.ne_main {
+    padding-top: 101px;
+}
+.ne_section {
+    padding: 85px 0;
+    h2 {
+        margin-bottom: 40px;
+        .ne_section_high {
+            color: $light-gray-color;
+        }
+    }
+}
+.ne_banner {
+    .carousel-caption {
+        right: auto;
+        bottom: auto;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        padding-top: 0;
+        padding-bottom: 0;
+        h3 {
+            font-size: 20px;
+            line-height: 28px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        h1 {
+            margin-bottom: 24px;
+            text-align: left;
+            max-width: 660px;
+        }
+        .ne_button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+    .carousel-control-next, 
+    .carousel-control-prev {
+        display: none;
+    }
+    .carousel-indicators {
+        margin: 0;
+        padding: 14px 120px;
+        button {
+            width: 8px;
+            height: 8px;
+            padding: 0;
+            margin: 0 5px;
+            border: none;
+            border-radius: 50%;
+            background-color: $primary-color-light;
+            opacity: 1;
+            &.active {
+                width: 40px;
+                height: 8px;
+                border-radius: 30px;
+                background-color: $primary-color;
+            }
+        }
+    }
+}
+.ne_home_ship_detail {
+    padding: 52px 0 32px 0;
+}
+.ne_home_ship_detail_wrap {
+    padding: 24px 40px;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    display: flex;
+}
+.ne_home_ship_detail_card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 0 20px;
+    border-right: 1px solid $border-color;
+    .ne_home_ship_detail_img {
+        width: 24px;
+        height: auto;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+    .ne_home_ship_detail_cont {
+        h4 {
+            margin-bottom: 2px;
+        }
+        h6 {
+            font-size: 14px;
+            line-height: 20px;
+            color: $text-color;
+        }
+    }
+    &:last-child {
+        border: 0;
+    }
+}
+.ne_home_explore_card {
+    padding: 40px;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+    h6 {
+        font-size: 14px;
+        line-height: 20px; 
+    }
+    .ne_home_explore_btn {
+        border: 0;
+        border-left: 2px solid $border-color;
+        background-color: transparent;
+        font-size: 14px;
+        line-height: 20px; 
+        color: $text-color;
+        padding: 8px 0 8px 12px;
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        .ne_home_explore_btn_img {
+            width: 12.5px;
+        }
+    }
+}
+.ne_swiper_slide {
+    .swiper-wrapper {
+        margin-bottom: 60px;
+    }
+    .swiper-pagination {
+        .swiper-pagination-bullet {
+            width: 6px;
+            height: 6px;
+            margin: 0 3px;
+            background-color: $light-gray-color-2;
+        }
+        .swiper-pagination-bullet-active {
+            background-color: $primary-color;
+        }
+    }
+}
+.ne_recommend_card_block {
+    .ne_recommend_card_top {
+        position: relative;
+        .ne_recommend_card_cart {
+            padding: 0;
+            border: 0;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: $white-color;
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            img {
+                width: 16px;
+                height: 16px;
+            }
+        }
+        .ne_recommend_card_img {
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+    .ne_recommend_card_cont {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 20px;
+        .ne_recommend_card_left {
+            h6 {
+                font-size: 14px;
+                line-height: 20px;
+                margin-bottom: 15px;
+            }
+        }
+        .ne_recommend_card_rating {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            img {
+                width: 20px;
+                height: auto;
+            }
+            .ne_recommend_card_rate {
+                display: block;
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+        .ne_recommend_card_right {
+            text-align: right;
+            h6 {
+                font-size: 14px;
+                line-height: 20px;
+                text-decoration: line-through;
+            }
+        }
+    }
+}
+.ne_home_new_collection {
+    padding: 52px 0;
+}
+.ne_new_collection_wrap {
+    padding: 90px 120px;
+    border-radius: 24px;
+    background-color: $gray-color-1;
+    background-image: url("../assets/images/background/ne_new_collection_bg.jpg");
+    background-repeat: no-repeat;
+    background-position: right;
+    overflow: hidden;
+    .ne_new_collection_cont {
+        h4 {
+            font-size: 20px;
+            line-height: 28px;
+            color: $text-color;
+            margin-bottom: 14px;
+        }
+        h2 {
+            margin-bottom: 24px;
+            max-width: 370px;
+            width: 100%;
+        }
+        h5 {
+            font-size: 20px;
+            line-height: 28px;
+            color: $text-color;
+            margin-bottom: 24px;
+        }
+    }
+}

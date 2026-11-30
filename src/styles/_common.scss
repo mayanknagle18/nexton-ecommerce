@@ -1,0 +1,21 @@
+.ne_container {
+    max-width: 1536px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 120px;
+}
+@media (max-width: 1199px){
+    .ne_container {
+        padding: 0 40px;
+    }
+}
+@media (max-width: 991px){
+    .ne_container {
+        padding: 0 30px;
+    }
+}
+@media (max-width: 767px){
+    .ne_container {
+        padding: 0 20px;
+    }
+}
