@@ -241,7 +241,7 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
                   <div className="ne_recommend_card_top">
                     <button type="button" className="ne_recommend_card_cart">
@@ -267,7 +267,7 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
                   <div className="ne_recommend_card_top">
                     <button type="button" className="ne_recommend_card_cart">
@@ -293,7 +293,7 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
                   <div className="ne_recommend_card_top">
                     <button type="button" className="ne_recommend_card_cart">
@@ -319,7 +319,7 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
                   <div className="ne_recommend_card_top">
                     <button type="button" className="ne_recommend_card_cart">

@@ -24,6 +24,36 @@
         padding: 70px 80px;
         border-radius: 20px;
     }
+    // shop style
+    .ne_shop_wrap {
+        gap: 24px;
+    }
+    .ne_shop_left {
+        max-width: 230px;
+    }
+    .ne_shop_category h4, .ne_shop_price_range h4, .ne_shop_order h4 {
+        margin-bottom: 20px;
+    }
+    .ne_shop_category {
+        padding-bottom: 30px;
+        margin-bottom: 24px;
+    }
+    .ne_shop_min_max_range {
+        height: 20px;
+        margin-bottom: 16px;
+    }
+    .ne_shop_min_max_price {
+        gap: 16px;
+    }
+    .ne_shop_price_range {
+        padding-bottom: 30px;
+        margin-bottom: 24px;
+    }
+    .ne_shop_min_max_price .ne_shop_min_price .ne_shop_price_wrap .ne_input, 
+    .ne_shop_min_max_price .ne_shop_max_price .ne_shop_price_wrap .ne_input {
+        height: 40px;
+    }
+    // shop style
 }
 @media (max-width: 1199px){
     // home style
@@ -93,6 +123,11 @@
     .ne_home_new_collection {
         padding: 40px 0;
     }
+    // shop style
+    .ne_shop_cont_wrap {
+        grid-template-columns: 1fr 1fr;
+    }
+    // shop style
 }
 @media (max-width: 991px){
     // home style
@@ -140,6 +175,14 @@
     .ne_new_collection_wrap .ne_new_collection_cont h2 {
         margin-bottom: 15px;
     }
+    // shop style
+    .ne_shop_sec {
+        padding: 50px 0;
+    }
+    .ne_recommend_shop_card {
+        margin-bottom: 40px;
+    }
+    // shop style
 }
 @media (max-width: 767px){
     // home style
@@ -205,4 +248,46 @@
         line-height: 20px;
         margin-bottom: 15px;
     }
+    // shop style
+    .ne_shop_sec {
+        padding: 40px 0;
+    } 
+    .ne_shop_cont_wrap {
+        grid-template-columns: 1fr;
+    }
+    // shop style  
+}
+@media (max-width: 576px){
+    // shop style
+    .ne_shop_left {
+        display: none;
+        max-width: 100%;
+        position: absolute;
+        left: 0;
+        top: 64px;
+        width: 100%;
+        background-color: $white-color;
+        z-index: 10;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid $border-color;
+        box-shadow: 0 4px 12px 0 $shadow-color;
+    }
+    .ne_shop_left.ne_shop_mob_left {
+        display: block;
+    }
+    .ne_shop_mob_filter {
+        display: flex;
+        justify-content: flex-end;
+    }
+    .ne_recommend_shop_card {
+        margin-bottom: 30px;
+    }
+    .ne_shop_wrap {
+        flex-direction: column;
+    }
+    .ne_pagination {
+        justify-content: center;
+    }
+    // shop style
 }
