@@ -710,3 +710,21 @@
   padding: 0 0 70px 0;
 }
 // product style
+// checkout style
+.ne_checkout_sec {
+  padding: 40px 0 72px 0;
+  h2 {
+    margin-bottom: 12px;
+  }
+}
+.ne_checkout_step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 52px;
+  h5 {
+    font-family: "poppins-medium", sans-serif;
+    color: $text-color;
+  }
+}
+// checkout style
