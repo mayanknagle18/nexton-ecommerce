@@ -10,9 +10,9 @@ import neProductGalleryImg2 from "../../assets/images/thumbnails/ne_product_gall
 import neProductGalleryImg3 from "../../assets/images/thumbnails/ne_product_gallery_img3.jpg";
 import neProductGalleryImg4 from "../../assets/images/thumbnails/ne_product_gallery_img4.jpg";
 import starGrayIcon from "../../assets/images/icons/ne_star_gray_icon.svg";
-import RecommendCartIcon from "../../assets/images/icons/ne_recommend_cart_icon.svg";
-import WhiteCartIcon from "../../assets/images/icons/ne_white_cart_icon.svg";
-import YellowStarRatingIcon from "../../assets/images/icons/ne_yellow_star_rating_icon.svg"; 
+import recommendCartIcon from "../../assets/images/icons/ne_recommend_cart_icon.svg";
+import whiteCartIcon from "../../assets/images/icons/ne_white_cart_icon.svg";
+import yellowStarRatingIcon from "../../assets/images/icons/ne_yellow_star_rating_icon.svg"; 
 import recommendItemImg from "../../assets/images/thumbnails/ne_recommend_item_img.jpg";
 import starRatingIcon from "../../assets/images/icons/ne_star_yellow_icon.svg";
 
@@ -50,7 +50,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                         New in
                                     </span>
                                     <button className="ne_product_bag_btn" type="button" aria-label="Add to bag">
-                                        <img src={RecommendCartIcon} alt="recommend cart icon" className="ne_recommend_cart_icon"/>
+                                        <img src={recommendCartIcon} alt="recommend cart icon" className="ne_recommend_cart_icon"/>
                                     </button>
                                     <Swiper
                                     modules={[Thumbs]}
@@ -109,7 +109,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_product_card_top">
                                     <div className="ne_product_card_ratings">
                                         <div className="ne_product_card_rate">
-                                            <img src={YellowStarRatingIcon} alt="yellow star icon" />
+                                            <img src={yellowStarRatingIcon} alt="yellow star icon" />
                                         </div>
                                         <span className="ne_product_card_rate_text">4.9</span>
                                         <span className="ne_product_card_dot">·</span>
@@ -136,7 +136,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                             <button type="button" className="ne_product_count_btn">+</button>
                                         </div>
                                         <button type="button" className="ne_button ne_product_btn_cart">
-                                            <img src={WhiteCartIcon} alt="white cart icon" />
+                                            <img src={whiteCartIcon} alt="white cart icon" />
                                             Add to cart
                                         </button>
                                     </div>
@@ -189,7 +189,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_recommend_card_block">  
                                     <div className="ne_recommend_card_top">
                                         <button type="button" className="ne_recommend_card_cart">
-                                        <img src={RecommendCartIcon} alt="recommend cart icon" />
+                                        <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
@@ -215,7 +215,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_recommend_card_block">  
                                     <div className="ne_recommend_card_top">
                                         <button type="button" className="ne_recommend_card_cart">
-                                        <img src={RecommendCartIcon} alt="recommend cart icon" />
+                                        <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
@@ -241,7 +241,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_recommend_card_block">  
                                     <div className="ne_recommend_card_top">
                                         <button type="button" className="ne_recommend_card_cart">
-                                            <img src={RecommendCartIcon} alt="recommend cart icon" />
+                                            <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
@@ -267,7 +267,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_recommend_card_block">  
                                     <div className="ne_recommend_card_top">
                                         <button type="button" className="ne_recommend_card_cart">
-                                            <img src={RecommendCartIcon} alt="recommend cart icon" />
+                                            <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
@@ -293,7 +293,7 @@ const ProductGallery = ({ images = defaultImages }) => {
                                 <div className="ne_recommend_card_block">  
                                     <div className="ne_recommend_card_top">
                                         <button type="button" className="ne_recommend_card_cart">
-                                            <img src={RecommendCartIcon} alt="recommend cart icon" />
+                                            <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
