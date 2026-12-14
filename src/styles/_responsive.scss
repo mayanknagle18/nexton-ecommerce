@@ -54,6 +54,56 @@
         height: 40px;
     }
     // shop style
+    // product style
+    .ne_product_main {
+        gap: 28px;
+    }
+    .ne_product_main .ne_product_left {
+        max-width: calc(100% - 420px);
+    }
+    .ne_product_card {
+        padding: 28px;
+    }
+    .ne_product_card .ne_product_card_top {
+        margin-bottom: 28px;
+    }
+    .ne_product_card .ne_product_size_wrap {
+        gap: 8px;
+        margin-bottom: 28px;
+    }
+    .ne_product_card .ne_product_size_btn {
+        border-radius: 10px;
+    }
+    .ne_product_card .ne_product_card_center {
+        margin-bottom: 28px;
+    }
+    .ne_product_card .ne_product_count_btn_wrap {
+        gap: 12px;
+        padding: 6px 10px;
+    }
+    .ne_product_card .ne_product_btn_cart {
+        gap: 6px;
+        padding: 12px 24px;
+    }
+    .ne_product_gallery_wrap {
+        gap: 12px;
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+    }
+    .ne_product_thumbs .swiper-slide {
+        border-radius: 12px;
+        margin-bottom: 12px !important;
+        height: 141px !important;
+    }
+    .ne_product_main_img {
+        border-radius: 12px;
+    }
+    .ne_product_thumbs {
+        height: 600px !important;
+    }
+    .ne_product_galley_cont_wrap {
+        gap: 50px;
+    }
 }
 @media (max-width: 1199px){
     // home style
@@ -128,6 +178,32 @@
         grid-template-columns: 1fr 1fr;
     }
     // shop style
+    // product style
+    .ne_product_main {
+        gap: 20px; 
+    }
+    .ne_product_gallery_wrap {
+        padding-bottom: 36px;
+        margin-bottom: 30px;
+    }
+    .ne_product_thumbs {
+        height: 570px !important;
+    }
+    .ne_product_thumbs .swiper-slide {
+        height: 133px !important;
+    }
+    .ne_product_card {
+        padding: 20px;
+    }
+    .ne_product_main .ne_product_left {
+        max-width: calc(100% - 400px);
+    } 
+    .ne_product_card .ne_product_card_top, .ne_product_card .ne_product_size_wrap, .ne_product_card .ne_product_card_center {
+        margin-bottom: 24px;
+    } 
+    .ne_product_recommendations {
+        padding: 0 0 60px 0;
+    }
 }
 @media (max-width: 991px){
     // home style
@@ -183,6 +259,34 @@
         margin-bottom: 40px;
     }
     // shop style
+    // product style
+    .ne_product_sec {
+        padding: 48px 0 80px;
+    }
+    .ne_product_gallery_wrap {
+        flex-direction: column-reverse;
+    }
+    .ne_product_thumbs {
+        height: auto !important;
+        width: 100%;
+    }
+    .ne_product_gallery_wrap .swiper-vertical > .swiper-wrapper { 
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr; 
+        grid-column-gap: 12px;
+    }
+    .ne_product_thumbs .swiper-slide {
+        height: auto !important;
+        width: 100%;
+        margin-bottom: 0 !important;
+    }
+    .ne_product_main .ne_product_left {
+        max-width: calc(100% - 380px);
+    }
+    .ne_product_card .ne_product_card_top, .ne_product_card .ne_product_size_wrap, .ne_product_card .ne_product_card_center {
+        margin-bottom: 20px;
+    } 
+    // product style
 }
 @media (max-width: 767px){
     // home style
@@ -256,6 +360,46 @@
         grid-template-columns: 1fr;
     }
     // shop style  
+    // product style
+    .ne_product_sec {
+        padding: 40px 0 64px;
+    }
+    .ne_product_main { 
+        gap: 40px;
+        flex-direction: column;
+    }
+    .ne_product_main .ne_product_left {
+        max-width: 100%;
+    }
+    .ne_product_gallery_wrap {
+        padding-bottom: 30px;
+        margin-bottom: 24px;
+    }
+    .ne_product_galley_cont_wrap {
+        gap: 32px;
+    }
+    .ne_product_card {
+        padding: 0;
+        border-radius: 0;
+        border: 0;
+    }
+    .ne_product_galley_cont h5 {
+        margin: 0;
+    } 
+    .ne_product_card .ne_product_card_top, .ne_product_card .ne_product_size_wrap, .ne_product_card .ne_product_card_center {
+        margin-bottom: 16px;
+    }
+    .ne_product_card .ne_product_card_bottom h5 {
+        margin-bottom: 0;
+    }
+    .ne_product_card .ne_product_card_ratings span {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .ne_product_recommendations {
+        padding: 0 0 40px 0;
+    }
+    // product style
 }
 @media (max-width: 576px){
     // shop style
@@ -264,7 +408,7 @@
         max-width: 100%;
         position: absolute;
         left: 0;
-        top: 64px;
+        top: 54px;
         width: 100%;
         background-color: $white-color;
         z-index: 10;
