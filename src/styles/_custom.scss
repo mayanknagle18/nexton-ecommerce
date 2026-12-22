@@ -854,3 +854,84 @@
   }
 }
 // checkout style
+// about us style
+.ne_about_sec {
+  padding: 40px 0 72px 0;
+}
+.ne_about_cont {
+  max-width: 650px;
+  margin-bottom: 60px;
+  h2 {
+    margin-bottom: 12px;
+  }
+  p {
+    color: $text-color;
+    font-family: "poppins-medium", sans-serif;
+  }
+}
+.ne_about_wrap {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  margin-bottom: 72px;
+  .ne_about_imgwrap {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+  .ne_about_detail {
+    width: 100%;
+    max-width: 560px;
+    h3 {
+      margin-bottom: 16px;
+    }
+    p {
+      color: $text-color;
+      font-family: "poppins-regular", sans-serif;
+    }
+  }
+}
+.ne_about_get_in_touch {
+  h3 {
+    margin-bottom: 40px;
+  }
+  .ne_about_get_touch_detail {
+    margin-bottom: 32px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+    h4 {
+      margin-bottom: 8px;
+    }
+    a {
+      color: $text-color;
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+  }
+  .ne_about_socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    a {
+      width: 24px;
+      height: auto;
+      overflow: hidden;
+      display: flex;
+    }
+  }
+}
+.ne_about_get_touch_wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 96px;
+  .ne_about_get_touch_det {
+    width: 100%;
+  }
+  .ne_about_us_form {
+    width: 100%;
+  }
+}
+// about us style

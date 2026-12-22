@@ -1,10 +1,10 @@
 import React from 'react';
-import Checkout from '../checkout/Checkout'; 
+import About from '../about/About';
 
 const Main = () => {
   return (
     <main className='ne_main'>
-      <Checkout/> 
+      <About/> 
     </main>
   )
 }

@@ -104,6 +104,14 @@
     .ne_product_galley_cont_wrap {
         gap: 50px;
     }
+    // about us style
+    .ne_about_wrap {
+        gap: 90px;
+        margin-bottom: 60px;
+    }
+    .ne_about_get_touch_wrap {
+        gap: 80px;
+    }
 }
 @media (max-width: 1199px){
     // home style
@@ -239,6 +247,23 @@
         border-radius: 12px;
         margin-bottom: 30px;
     }
+    // about us style
+    .ne_about_cont {
+        margin-bottom: 50px;
+    }
+    .ne_about_wrap {
+        gap: 60px;
+        margin-bottom: 50px;
+    }
+    .ne_about_get_touch_wrap {
+        gap: 60px;
+    }
+    .ne_about_get_in_touch h3 {
+        margin-bottom: 30px;
+    }
+    .ne_about_get_in_touch .ne_about_get_touch_detail {
+        margin-bottom: 28px;
+    }
 }
 @media (max-width: 991px){
     // home style
@@ -354,6 +379,29 @@
     }
     .ne_checkout_order_wrap .ne_checkout_order_cont h6 {
         margin-bottom: 16px;
+    }
+    // about us style
+    .ne_about_cont h2 {
+        margin-bottom: 8px;
+    }
+    .ne_about_cont {
+        margin-bottom: 40px;
+    }
+    .ne_about_wrap {
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+    .ne_about_get_in_touch h3 {
+        margin-bottom: 20px;
+    }
+    .ne_about_get_touch_wrap {
+        gap: 40px;
+    }
+    .ne_about_get_in_touch .ne_about_get_touch_detail h4 {
+        margin-bottom: 5px;
+    }
+    .ne_about_get_in_touch .ne_about_get_touch_detail {
+        margin-bottom: 20px;
     }
 }
 @media (max-width: 767px){
@@ -484,6 +532,38 @@
     .ne_check_conf_wrap h5, .ne_check_order_wrap h5, .ne_checkout_step h5 {
         margin-bottom: 0;
     } 
+    // about us style
+    .ne_about_sec {
+        padding: 30px 0 50px 0;
+    }
+    .ne_about_cont {
+        margin-bottom: 30px;
+        max-width: 100%;
+    }
+    .ne_about_wrap {
+        gap: 30px;
+        margin-bottom: 30px;
+        flex-direction: column;
+    }
+    .ne_about_wrap_reverse {
+        flex-direction: column-reverse;
+    }
+    .ne_about_wrap .ne_about_detail {
+        max-width: 100%;
+    }
+    .ne_about_get_touch_wrap {
+        gap: 30px;
+        flex-direction: column;
+    }
+    .ne_about_get_in_touch h3 {
+        margin-bottom: 16px;
+    }
+    .ne_about_get_in_touch .ne_about_get_touch_detail {
+        margin-bottom: 16px;
+    }
+    .ne_about_wrap .ne_about_detail h3 {
+        margin-bottom: 12px;
+    }
 }
 @media (max-width: 576px){
     // shop style
