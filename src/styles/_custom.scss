@@ -636,38 +636,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-  }
-  .ne_product_count_btn_wrap {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 8px 12px;
-    border-radius: 16px;
-    background: $gray-color;
-  }
-  .ne_product_count_btn {
-    width: 24px;
-    height: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    border: 1px solid $border-color;
-    background: $white-color;
-    font-size: 18px;
-    line-height: 1;
-    cursor: pointer;
-    &.ne_product_count_btn_disable {
-      color: $primary-color;
-      cursor: not-allowed;
-      pointer-events: none;
-    }
-  }
-  .ne_product_count_value {
-    min-width: 16px;
-    text-align: center;
-    font-family: "poppins-medium", sans-serif;
-  }
+  } 
   .ne_product_btn_cart {
     display: flex;
     align-items: center;
@@ -717,6 +686,14 @@
     margin-bottom: 12px;
   }
 }
+.ne_checkout_main {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  .ne_checkout_form_wrap {
+    width: 100%;
+  }
+}
 .ne_checkout_step {
   display: flex;
   align-items: center;
@@ -725,6 +702,155 @@
   h5 {
     font-family: "poppins-medium", sans-serif;
     color: $text-color;
+  }
+}
+.ne_checkout_checkwrap {
+  border: 1px solid $border-color;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  .ne_checkout_checkhead {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid $border-color;
+    img {
+      width: 24px;
+      height: auto;
+    }
+    h5 {
+      font-family: "poppins-medium", sans-serif;
+      color: $text-color;
+      text-transform: uppercase;
+    }
+  }
+  .ne_checkout_checkbody {
+    padding: 24px; 
+  }
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+.ne_label_input_main {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 24px;
+  &:last-child {
+    margin-bottom: 0;
+  }
+  .ne_label_input_wrap {
+    width: 100%;
+  }
+}
+.ne_product_count_btn_wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 12px;
+  border-radius: 16px;
+  background: $gray-color;
+}
+.ne_product_count_btn {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid $border-color;
+  background: $white-color;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  &.ne_product_count_btn_disable {
+    color: $primary-color;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
+.ne_product_count_value {
+  min-width: 16px;
+  text-align: center;
+  font-family: "poppins-medium", sans-serif;
+}
+.ne_checkout_order_summary {
+  width: 100%;
+  h3 {
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid $border-color;
+  }
+}
+.ne_checkout_order_wrap {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid $border-color;
+  .ne_checkout_order_img {
+    width: 96px;
+    height: auto;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .ne_checkout_order_cont {
+    width: 100%;
+    h5 {
+      margin-bottom: 4px;
+    }
+    h6 {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+      line-height: 20px;
+      margin-bottom: 20px;
+      img {
+        width: 14px;
+        height: auto;
+      }
+    }
+  }
+  .ne_checkout_quant_price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .ne_checkout_price_wrap {
+    h5 {
+      margin-bottom: 0;
+    }
+    h6 {
+      margin-bottom: 0;
+      text-decoration: line-through;
+      justify-content: flex-end;
+    }
+  }
+}
+.ne_check_conf_wrap {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  h5 {
+    font-family: "poppins-regular", sans-serif;
+    color: $text-color;
+  }
+}
+.ne_check_order_wrap {
+  margin: 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.ne_check_btn_wrap {
+  .ne_button {
+    width: 100%;
   }
 }
 // checkout style
