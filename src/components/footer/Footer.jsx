@@ -11,7 +11,7 @@ import verisignIcon from "../../assets/images/icons/ne_verisign_icon.svg";
 
 const Footer = () => {
   return (
-    <div className="ne_footer">
+    <footer className="ne_footer">
         <div className="ne_footer_top">
             <div className="ne_container">
                 <div className="ne_footer_top_wrap">
@@ -97,7 +97,7 @@ const Footer = () => {
                 </div>
             </div>
         </div>
-    </div>
+    </footer>
   )
 }
 

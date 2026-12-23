@@ -1,0 +1,37 @@
+@use "variables" as *;
+.ne_sidebar {
+    &.offcanvas {
+        width: 450px;
+        .offcanvas-header {
+            padding: 20px;
+            border-bottom: 1px solid $border-color;
+            .btn-close {
+                opacity: 1;
+                &:focus {
+                    box-shadow: none;
+                }
+                &:focus-visible {
+                    outline: none;
+                }
+            }
+            .offcanvas-title {
+                font-family: "poppins-semibold", sans-serif;
+            }
+        }
+        .offcanvas-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            justify-content: space-between;
+        }
+    }
+}
+@media(max-width: 480px){
+    .ne_sidebar.offcanvas {
+        width: 100%;
+    }
+    .ne_sidebar.offcanvas .offcanvas-header .btn-close {
+        font-size: 14px;
+    }
+}
