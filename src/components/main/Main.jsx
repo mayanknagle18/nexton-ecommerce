@@ -1,10 +1,10 @@
-import React from 'react';
-import About from '../about/About';
+import React from 'react';  
+import Register from '../auth/Register';
 
 const Main = () => {
   return (
     <main className='ne_main'>
-      <About/> 
+      <Register/>
     </main>
   )
 }
