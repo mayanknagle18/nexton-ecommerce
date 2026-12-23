@@ -1,5 +1,5 @@
 import React from 'react';  
-import { BrowserRouter, Route, Routes } from 'react-router';
+import { Route, Routes } from 'react-router';
 import Home from '../home/Home';
 import Shop from '../shop/Shop';
 import ProductGallery from '../product/Product';
@@ -10,8 +10,7 @@ import Register from '../auth/Register';
 
 const Main = () => {
   return (
-    <main className='ne_main'>
-      <BrowserRouter>
+    <main className='ne_main'> 
         <Routes>
           <Route element={<Home/>} path="/"/>
           <Route element={<Shop/>} path="/shop"/>
@@ -20,8 +19,7 @@ const Main = () => {
           <Route element={<About/>} path="/about"/>
           <Route element={<Login/>} path="/login"/>
           <Route element={<Register/>} path="/register"/>
-        </Routes>
-      </BrowserRouter> 
+        </Routes> 
     </main>
   )
 }

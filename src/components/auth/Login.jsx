@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router';
 
 const Login = () => {
   return (
@@ -28,7 +29,7 @@ const Login = () => {
                         <div className="au_auth_divider"></div>
                     </div>
                     <div className="au_auth_new_user">
-                        <h5>New user? <a href="#">Create an account</a></h5>
+                        <h5>New user? <Link to="/register">Create an account</Link></h5>
                     </div>
                 </form>
             </div>

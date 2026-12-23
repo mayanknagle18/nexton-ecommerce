@@ -11,9 +11,11 @@ import mobileLogo from "../../assets/images/thumbnails/ne_mob_logo.svg";
 import searchIcon from "../../assets/images/icons/ne_search_icon.svg";
 import productImage from "../../assets/images/thumbnails/ne_product_gallery_img1.jpg";
 import resizeIcon from "../../assets/images/icons/ne_resize_icon.svg";
+import { useNavigate } from 'react-router';
 
 const Header = () => {
     const [cartSidebar, setCartSidebar] = useState(false);
+    const navigateLogin = useNavigate();
     const showSidebar = () => {
         setCartSidebar(true);
     };
@@ -39,7 +41,7 @@ const Header = () => {
                     <Navbar.Toggle aria-controls="navbarScroll" className="ne_header_toggle"/> 
                     <Navbar.Collapse id="navbarScroll" className="ne_navbar_collapse">
                         <div className="ne_header_right">
-                            <button className="ne_user_btn">
+                            <button className="ne_user_btn" onClick={() => navigateLogin("/login")}>
                                 <img src={userIcon} alt="user icon" className="ne_user_icon"/>
                             </button>
                             <div className="ne_header_cart">

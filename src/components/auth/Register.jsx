@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const Register = () => {
   return (
@@ -34,7 +35,7 @@ const Register = () => {
                         <div className="au_auth_divider"></div>
                     </div>
                     <div className="au_auth_new_user">
-                        <h5>Already a member? <a href="#">Login</a></h5>
+                        <h5>Already a member? <Link to="/login">Login</Link></h5>
                     </div>
                 </form>
             </div>
