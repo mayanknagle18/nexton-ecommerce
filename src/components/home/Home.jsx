@@ -17,6 +17,7 @@ import rightGrayArrowIcon from "../../assets/images/icons/ne_right_gray_arrow.sv
 import recommendCartIcon from "../../assets/images/icons/ne_recommend_cart_icon.svg";
 import recommendItemImg from "../../assets/images/thumbnails/ne_recommend_item_img.jpg";
 import starRatingIcon from "../../assets/images/icons/ne_star_yellow_icon.svg";
+import { Link } from 'react-router';
 
 const Home = () => {
   return (
@@ -217,14 +218,14 @@ const Home = () => {
             >
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -243,14 +244,14 @@ const Home = () => {
               </SwiperSlide>  
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -269,14 +270,14 @@ const Home = () => {
               </SwiperSlide>  
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -295,14 +296,14 @@ const Home = () => {
               </SwiperSlide>  
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -321,14 +322,14 @@ const Home = () => {
               </SwiperSlide>  
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -376,14 +377,14 @@ const Home = () => {
             >
               <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -400,16 +401,16 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -426,16 +427,16 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -452,16 +453,16 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>
@@ -478,16 +479,16 @@ const Home = () => {
                   </div>
                 </div>
               </SwiperSlide>  
-                <SwiperSlide>
+              <SwiperSlide>
                 <div className="ne_recommend_card_block">  
-                  <div className="ne_recommend_card_top">
+                  <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                     <button type="button" className="ne_recommend_card_cart">
                       <img src={recommendCartIcon} alt="recommend cart icon" />
                     </button>
                     <div className="ne_recommend_card_img">
                       <img src={recommendItemImg} alt="recommend item img" />
                     </div>
-                  </div>
+                  </Link>
                   <div className="ne_recommend_card_cont">
                     <div className="ne_recommend_card_left">
                       <h5>Black Automatic Watch</h5>

@@ -5,6 +5,7 @@ import starRatingIcon from "../../assets/images/icons/ne_star_yellow_icon.svg";
 import leftArrowIcon from "../../assets/images/icons/ne_left_arrow_icon.svg";
 import rightArrowIcon from "../../assets/images/icons/ne_right_arrow_icon.svg";
 import filterIcon from "../../assets/images/icons/ne_filter_icon.svg";
+import { Link } from 'react-router';
 
 const Shop = () => {
     const [shopFilterState, setShopFilterState] = useState(false);
@@ -133,14 +134,14 @@ const Shop = () => {
                     <div className="ne_shop_right">
                         <div className="ne_shop_cont_wrap">
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -157,14 +158,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -181,14 +182,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -205,14 +206,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -229,14 +230,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -253,14 +254,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -277,14 +278,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -301,14 +302,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -325,14 +326,14 @@ const Shop = () => {
                                 </div>
                             </div>
                             <div className="ne_recommend_card_block ne_recommend_shop_card">  
-                                <div className="ne_recommend_card_top">
+                                <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                     <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                     </button>
                                     <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                     </div>
-                                </div>
+                                </Link>
                                 <div className="ne_recommend_card_cont">
                                     <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>

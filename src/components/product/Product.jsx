@@ -15,6 +15,7 @@ import whiteCartIcon from "../../assets/images/icons/ne_white_cart_icon.svg";
 import yellowStarRatingIcon from "../../assets/images/icons/ne_yellow_star_rating_icon.svg"; 
 import recommendItemImg from "../../assets/images/thumbnails/ne_recommend_item_img.jpg";
 import starRatingIcon from "../../assets/images/icons/ne_star_yellow_icon.svg";
+import { Link } from "react-router";
 
 const defaultImages = [neProductGalleryImg1, neProductGalleryImg2, neProductGalleryImg3, neProductGalleryImg4];
 
@@ -187,14 +188,14 @@ const ProductGallery = ({ images = defaultImages }) => {
                             >
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <div className="ne_recommend_card_top">
+                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                         <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                         </div>
-                                    </div>
+                                    </Link>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                         <h5>Black Automatic Watch</h5>
@@ -213,14 +214,14 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <div className="ne_recommend_card_top">
+                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                         <button type="button" className="ne_recommend_card_cart">
                                         <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                         <img src={recommendItemImg} alt="recommend item img" />
                                         </div>
-                                    </div>
+                                    </Link>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
@@ -239,14 +240,14 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <div className="ne_recommend_card_top">
+                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
                                         </div>
-                                    </div>
+                                    </Link>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
@@ -265,14 +266,14 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <div className="ne_recommend_card_top">
+                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
                                         </div>
-                                    </div>
+                                    </Link>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
@@ -291,14 +292,14 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <div className="ne_recommend_card_top">
+                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
                                         <div className="ne_recommend_card_img">
                                             <img src={recommendItemImg} alt="recommend item img" />
                                         </div>
-                                    </div>
+                                    </Link>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
