@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
-import "swiper/css/pagination";
+import "swiper/css/pagination"; 
 import bannerImage1 from "../../assets/images/background/ne_banner_bg_1.jpg";
 import bannerImage2 from "../../assets/images/background/ne_banner_bg_2.jpg";
 import bannerImage3 from "../../assets/images/background/ne_banner_bg_3.jpg";
@@ -32,7 +32,7 @@ const Home = () => {
                 <div className="ne_container">
                   <h3>Starting from: $49.99</h3>
                   <h1>Exclusive collection for everyone</h1>
-                  <button className="ne_button">Explore now
+                  <button className="ne_button" onClick={() => window.location.href = "/shop"}>Explore now
                     <img src={searchWhiteIcon} alt="search white icon" className="ne_search_white_icon"/>
                   </button>
                 </div>
@@ -46,7 +46,7 @@ const Home = () => {
               <div className="ne_container">
                 <h3>Up to 40% Off on New Arrivals</h3>
                 <h1>Upgrade your style with latest trends</h1>
-                <button className="ne_button">Explore now
+                <button className="ne_button" onClick={() => window.location.href = "/shop"}>Explore now
                   <img src={searchWhiteIcon} alt="search white icon" className="ne_search_white_icon"/>
                 </button>
               </div>
@@ -62,7 +62,7 @@ const Home = () => {
                 <h1>
                   Discover something special every day
                 </h1>
-                <button className="ne_button">Explore now
+                <button className="ne_button" onClick={() => window.location.href = "/shop"}>Explore now
                   <img src={searchWhiteIcon} alt="search white icon" className="ne_search_white_icon"/>
                 </button>
               </div>
@@ -516,7 +516,7 @@ const Home = () => {
               <h4>100% Original Products</h4>
               <h2>The All New Fashion Collection Items</h2>
               <h5>Starting from: $59.99</h5>
-              <button type="button" className="ne_button">Shop now</button>
+              <button type="button" className="ne_button" onClick={() => window.location.href = "/shop"}>Shop now</button>
             </div>
           </div>
         </div>
