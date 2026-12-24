@@ -46,6 +46,36 @@
         }
     }
 }
+.ne_input_btn_wrap {
+    position: relative;
+    .ne_input {
+        padding-right: 40px;
+    }
+    .ne_show_pass_btn {
+        background-color: transparent;
+        border: 0;
+        padding: 0;
+        width: 20px;
+        height: auto;
+        display: flex;
+        overflow: hidden;
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        .ne_eye_close {
+            display: none;
+        }
+    }
+    .ne_show_pass_close_btn {
+        .ne_eye_open {
+            display: none;
+        }
+        .ne_eye_close {
+            display: block;
+        }
+    }
+}
 @media (max-width: 1199px) {
     .ne_auth_wrap h2 {
         margin-bottom: 50px;
