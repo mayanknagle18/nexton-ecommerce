@@ -188,66 +188,16 @@ const ProductGallery = ({ images = defaultImages }) => {
                             >
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
-                                        <button type="button" className="ne_recommend_card_cart">
-                                        <img src={recommendCartIcon} alt="recommend cart icon" />
-                                        </button>
-                                        <div className="ne_recommend_card_img">
-                                        <img src={recommendItemImg} alt="recommend item img" />
-                                        </div>
-                                    </Link>
-                                    <div className="ne_recommend_card_cont">
-                                        <div className="ne_recommend_card_left">
-                                        <h5>Black Automatic Watch</h5>
-                                        <h6>Accessories</h6>
-                                        <div className="ne_recommend_card_rating">
-                                            <img src={starRatingIcon} alt="recommend rating icon" />
-                                            <span className="ne_recommend_card_rate">4.9 (98)</span>
-                                        </div>
-                                        </div>
-                                        <div className="ne_recommend_card_right">
-                                        <h5>$169.99</h5>
-                                        <h6>$199.99</h6>
-                                        </div>
-                                    </div>
-                                </div>
-                            </SwiperSlide>  
-                            <SwiperSlide>
-                                <div className="ne_recommend_card_block">  
-                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
-                                        <button type="button" className="ne_recommend_card_cart">
-                                        <img src={recommendCartIcon} alt="recommend cart icon" />
-                                        </button>
-                                        <div className="ne_recommend_card_img">
-                                        <img src={recommendItemImg} alt="recommend item img" />
-                                        </div>
-                                    </Link>
-                                    <div className="ne_recommend_card_cont">
-                                        <div className="ne_recommend_card_left">
-                                            <h5>Black Automatic Watch</h5>
-                                            <h6>Accessories</h6>
-                                            <div className="ne_recommend_card_rating">
-                                                <img src={starRatingIcon} alt="recommend rating icon" />
-                                                <span className="ne_recommend_card_rate">4.9 (98)</span>
+                                    <div className="ne_recommend_card_top">
+                                        <Link onClick={()=> window.location.href="/product"}> 
+                                            <div className="ne_recommend_card_img">
+                                                <img src={recommendItemImg} alt="recommend item img" />
                                             </div>
-                                        </div>
-                                        <div className="ne_recommend_card_right">
-                                        <h5>$169.99</h5>
-                                        <h6>$199.99</h6>
-                                        </div>
-                                    </div>
-                                </div>
-                            </SwiperSlide>  
-                            <SwiperSlide>
-                                <div className="ne_recommend_card_block">  
-                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
+                                        </Link>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
-                                        <div className="ne_recommend_card_img">
-                                            <img src={recommendItemImg} alt="recommend item img" />
-                                        </div>
-                                    </Link>
+                                    </div>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
@@ -266,14 +216,16 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
+                                    <div className="ne_recommend_card_top">
+                                        <Link onClick={()=> window.location.href="/product"}> 
+                                            <div className="ne_recommend_card_img">
+                                                <img src={recommendItemImg} alt="recommend item img" />
+                                            </div>
+                                        </Link>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
-                                        <div className="ne_recommend_card_img">
-                                            <img src={recommendItemImg} alt="recommend item img" />
-                                        </div>
-                                    </Link>
+                                    </div>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
@@ -292,14 +244,72 @@ const ProductGallery = ({ images = defaultImages }) => {
                             </SwiperSlide>  
                             <SwiperSlide>
                                 <div className="ne_recommend_card_block">  
-                                    <Link className="ne_recommend_card_top" onClick={()=> window.location.href="/product"}>
+                                    <div className="ne_recommend_card_top">
+                                        <Link onClick={()=> window.location.href="/product"}> 
+                                            <div className="ne_recommend_card_img">
+                                                <img src={recommendItemImg} alt="recommend item img" />
+                                            </div>
+                                        </Link>
                                         <button type="button" className="ne_recommend_card_cart">
                                             <img src={recommendCartIcon} alt="recommend cart icon" />
                                         </button>
-                                        <div className="ne_recommend_card_img">
-                                            <img src={recommendItemImg} alt="recommend item img" />
+                                    </div>
+                                    <div className="ne_recommend_card_cont">
+                                        <div className="ne_recommend_card_left">
+                                            <h5>Black Automatic Watch</h5>
+                                            <h6>Accessories</h6>
+                                            <div className="ne_recommend_card_rating">
+                                                <img src={starRatingIcon} alt="recommend rating icon" />
+                                                <span className="ne_recommend_card_rate">4.9 (98)</span>
+                                            </div>
                                         </div>
-                                    </Link>
+                                        <div className="ne_recommend_card_right">
+                                            <h5>$169.99</h5>
+                                            <h6>$199.99</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </SwiperSlide>  
+                            <SwiperSlide>
+                                <div className="ne_recommend_card_block">  
+                                    <div className="ne_recommend_card_top">
+                                        <Link onClick={()=> window.location.href="/product"}> 
+                                            <div className="ne_recommend_card_img">
+                                                <img src={recommendItemImg} alt="recommend item img" />
+                                            </div>
+                                        </Link>
+                                        <button type="button" className="ne_recommend_card_cart">
+                                            <img src={recommendCartIcon} alt="recommend cart icon" />
+                                        </button>
+                                    </div>
+                                    <div className="ne_recommend_card_cont">
+                                        <div className="ne_recommend_card_left">
+                                            <h5>Black Automatic Watch</h5>
+                                            <h6>Accessories</h6>
+                                            <div className="ne_recommend_card_rating">
+                                                <img src={starRatingIcon} alt="recommend rating icon" />
+                                                <span className="ne_recommend_card_rate">4.9 (98)</span>
+                                            </div>
+                                        </div>
+                                        <div className="ne_recommend_card_right">
+                                            <h5>$169.99</h5>
+                                            <h6>$199.99</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </SwiperSlide>  
+                            <SwiperSlide>
+                                <div className="ne_recommend_card_block">  
+                                    <div className="ne_recommend_card_top">
+                                        <Link onClick={()=> window.location.href="/product"}> 
+                                            <div className="ne_recommend_card_img">
+                                                <img src={recommendItemImg} alt="recommend item img" />
+                                            </div>
+                                        </Link>
+                                        <button type="button" className="ne_recommend_card_cart">
+                                            <img src={recommendCartIcon} alt="recommend cart icon" />
+                                        </button>
+                                    </div>
                                     <div className="ne_recommend_card_cont">
                                         <div className="ne_recommend_card_left">
                                             <h5>Black Automatic Watch</h5>
